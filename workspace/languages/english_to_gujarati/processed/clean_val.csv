@@ -1,0 +1,501 @@
+source,target
+my friend is going to ahmedabad in the evening.,maaro mitra saanje ahmedabad jaai rahyaa chhe.
+he is not going to university every day.,te darroj yunivarsitimaa nathi jaavaanaa.
+my brother needs to complete the work in the morning.,maaraa bhaaine savaare kaam pooru karvu jaroori chhe.
+we have to check my email this morning.,amaare aaje savaare maaro imel chek karvo chhe.
+our teacher is not going to the railway station at 5 pm.,amaaraa shikshak paanch vaagye relve steshane nathi jaavaanaa.
+my roommate is going to the museum on wednesday.,maaro roommet budhvaare sangraahaalayamaan jaai rahyaa chhe.
+she wants to attend the lecture on sunday.,te ravivaare lekchar atend karvo ichchhe chhe.
+my sister is going to the cafe on monday.,maari bahen somvaare kefemaa jaai rahyaa chhe.
+i want to learn python at night.,hun raate paythan shikhvu ichchhe chhe.
+she wants to clean the room this morning.,te aaje savaare room saaf karvo ichchhe chhe.
+i need to cook dinner on tuesday.,maare mangalvaare raatnu jamvaanu banaavvu jaroori chhe.
+he wants to drink some water every day.,te darroj thodu paani pivu ichchhe chhe.
+my mother is not going to bangalore at night.,maari mummy raate bengaluru nathi jaavaanaa.
+he needs to learn python on friday.,tene shukravaare paythan shikhvu jaroori chhe.
+my sister will go to the gym this weekend.,maari bahen aa vikend par jimmaa jashe.
+she is going to surat every day.,te darroj surat jaai rahyaa chhe.
+you have to complete the work on wednesday.,tamaare budhvaare kaam pooru karvu chhe.
+he needs to study for the exam at 5 pm.,tene paanch vaagye pariksha maate bhanvu jaroori chhe.
+we are going to the cafe today.,ame aaje kefemaa jaai rahyaa chhiye.
+my friend wants to wash the clothes after lunch.,maaro mitra jamiyaa pachhi kapdaa dhovaa ichchhe chhe.
+we need to learn python soon.,amaare jaldij paythan shikhvu jaroori chhe.
+our teacher is not going to university before dinner.,amaaraa shikshak raatnaa jamvaa pahelaa yunivarsitimaa nathi jaavaanaa.
+my friend has to charge my phone next week.,maaraa mitrane aavtaa athaavaadiye maaro fon chaarj karvo chhe.
+he needs to practice coding tomorrow.,tene kaale koding ni prektis karvi jaroori chhe.
+you want to listen to music on thursday.,tame guruvaare sangeet saambhalvu ichchhe chhe.
+i am stuck in traffic,hun trafikmaa fasaai gayo chhu
+i am going to delhi this evening.,hun aaje saanje delhi jaaun chhu.
+my father is going to the lab at night.,maaraa pappa raate lebmaa jaai rahyaa chhe.
+they need to upload the file next week.,temne aavtaa athaavaadiye faail aplod karvi jaroori chhe.
+i need to read a book on wednesday.,maare budhvaare ek pustak vaanchvu jaroori chhe.
+they are not going to bangalore on sunday.,te o ravivaare bengaluru nathi jaavaanaa.
+she will go to the hospital this afternoon.,te aaje bapore hospitale jashe.
+my mother is not going to surat after lunch.,maari mummy jamiyaa pachhi surat nathi jaavaanaa.
+my roommate is not going to the gym on friday.,maaro roommet shukravaare jimmaa nathi jaavaanaa.
+i will go to the temple today.,hun aaje mandire jaish.
+you have to fix the bug this weekend.,tamaare aa vikend par bag fiks karvo chhe.
+you need to upload the file on sunday.,tamaare ravivaare faail aplod karvi jaroori chhe.
+i am not going to the market before dinner.,hun raatnaa jamvaa pahelaa bajaare nathi jaavaano.
+my brother has to learn python on saturday.,maaraa bhaaine shanivaare paythan shikhvu chhe.
+i need to write the notes before dinner.,maare raatnaa jamvaa pahelaa nots lakhvi jaroori chhe.
+they are not going to mumbai before dinner.,te o raatnaa jamvaa pahelaa mumbai nathi jaavaanaa.
+you are not going to the bus stop in the morning.,tame savaare bas stope nathi jaavaanaa.
+my brother is not going to the museum tomorrow.,maaro bhaai kaale sangraahaalayamaan nathi jaavaanaa.
+our teacher is going to the railway station after lunch.,amaaraa shikshak jamiyaa pachhi relve steshane jaai rahyaa chhe.
+you have to take some rest before dinner.,tamaare raatnaa jamvaa pahelaa thodo aaraam karvo chhe.
+he will go to the hostel on friday.,te shukravaare hostelmaa jashe.
+i will go to the railway station soon.,hun jaldij relve steshane jaish.
+i have to check my email this evening.,maare aaje saanje maaro imel chek karvo chhe.
+she needs to watch a movie tomorrow.,tene kaale ek filam jovi jaroori chhe.
+our teacher will go to the restaurant at 5 pm.,amaaraa shikshak paanch vaagye restorantmaa jashe.
+the student is going to vadodara this evening.,vidyaarthi aaje saanje vadodara jaai rahyaa chhe.
+i want to study for the exam on thursday.,hun guruvaare pariksha maate bhanvu ichchhe chhe.
+she wants to learn python on friday.,te shukravaare paythan shikhvu ichchhe chhe.
+we are going to the gym on monday.,ame somvaare jimmaa jaai rahyaa chhiye.
+she wants to have breakfast on friday.,te shukravaare naasto karvo ichchhe chhe.
+they need to take some rest every day.,temne darroj thodo aaraam karvo jaroori chhe.
+my friend wants to wash the clothes on tuesday.,maaro mitra mangalvaare kapdaa dhovaa ichchhe chhe.
+he has to submit the assignment at night.,tene raate asaaiment sabmit karvu chhe.
+my roommate is going to the cafe on wednesday.,maaro roommet budhvaare kefemaa jaai rahyaa chhe.
+my sister is not going to surat in the morning.,maari bahen savaare surat nathi jaavaanaa.
+my friend is not going to the hospital soon.,maaro mitra jaldij hospitale nathi jaavaanaa.
+you will go to the classroom before dinner.,tame raatnaa jamvaa pahelaa klaasroommaa jashe.
+i have to check my email right now.,maare atyaare maaro imel chek karvo chhe.
+my friend will go to the railway station this weekend.,maaro mitra aa vikend par relve steshane jashe.
+our team will go to office on thursday.,amaari tim guruvaare ofise jashe.
+they will go to the gym in the morning.,te o savaare jimmaa jashe.
+did you push the code?,tame kod push kari didho?
+you will go to the cafe on sunday.,tame ravivaare kefemaa jashe.
+she has to finish this project on friday.,tene shukravaare aa projekt pooro karvo chhe.
+he has to listen to music at 5 pm.,tene paanch vaagye sangeet saambhalvu chhe.
+you need to complete the work this weekend.,tamaare aa vikend par kaam pooru karvu jaroori chhe.
+he is not going to the classroom soon.,te jaldij klaasroommaa nathi jaavaanaa.
+we want to wash the clothes tonight.,ame aaje raate kapdaa dhovaa ichchhe chhe.
+my friend needs to upload the file tomorrow.,maaraa mitrane kaale faail aplod karvi jaroori chhe.
+my friend wants to listen to music at 5 pm.,maaro mitra paanch vaagye sangeet saambhalvu ichchhe chhe.
+my mother is going to vadodara this evening.,maari mummy aaje saanje vadodara jaai rahyaa chhe.
+you will go to the railway station this evening.,tame aaje saanje relve steshane jashe.
+our teacher will go to the library this evening.,amaaraa shikshak aaje saanje laibrerimaa jashe.
+she needs to drink tea on thursday.,tene guruvaare chaa pivi jaroori chhe.
+you will go to bangalore today.,tame aaje bengaluru jashe.
+i need to play cricket on friday.,maare shukravaare kriket ramvu jaroori chhe.
+they need to attend the lecture at 8 am.,temne aath vaagye lekchar atend karvo jaroori chhe.
+our team is going to college after lunch.,amaari tim jamiyaa pachhi koleje jaai rahyaa chhe.
+he is going to the temple this afternoon.,te aaje bapore mandire jaai rahyaa chhe.
+she wants to wash the clothes on sunday.,te ravivaare kapdaa dhovaa ichchhe chhe.
+you are not going to mumbai on wednesday.,tame budhvaare mumbai nathi jaavaanaa.
+she has to watch a movie tomorrow.,tene kaale ek filam jovi chhe.
+the student is not going to the canteen after lunch.,vidyaarthi jamiyaa pachhi kentinmaa nathi jaavaanaa.
+they have to check my email this morning.,temne aaje savaare maaro imel chek karvo chhe.
+she is going to the lab at night.,te raate lebmaa jaai rahyaa chhe.
+my sister is not going to vadodara in the evening.,maari bahen saanje vadodara nathi jaavaanaa.
+they need to meet my friends on thursday.,temne guruvaare maaraa mitrone malvu jaroori chhe.
+he has to fix the bug this afternoon.,tene aaje bapore bag fiks karvo chhe.
+they are not going to office right now.,te o atyaare ofise nathi jaavaanaa.
+they need to submit the assignment in the evening.,temne saanje asaaiment sabmit karvu jaroori chhe.
+my father is going to office at night.,maaraa pappa raate ofise jaai rahyaa chhe.
+i will go to the market right now.,hun atyaare bajaare jaish.
+my mother will go to rajkot this morning.,maari mummy aaje savaare rajkot jashe.
+they want to submit the assignment on tuesday.,te o mangalvaare asaaiment sabmit karvu ichchhe chhe.
+we want to buy groceries at night.,ame raate kariyaanu kharidvu ichchhe chhe.
+my friend has to wash the clothes on sunday.,maaraa mitrane ravivaare kapdaa dhovaa chhe.
+my friend has to write the notes at 5 pm.,maaraa mitrane paanch vaagye nots lakhvi chhe.
+he is not going to the hostel in the evening.,te saanje hostelmaa nathi jaavaanaa.
+my friend will go to college tonight.,maaro mitra aaje raate koleje jashe.
+we want to upload the file this weekend.,ame aa vikend par faail aplod karvi ichchhe chhe.
+my father is going to vadodara at 5 pm.,maaraa pappa paanch vaagye vadodara jaai rahyaa chhe.
+our team is going to pune on wednesday.,amaari tim budhvaare pune jaai rahyaa chhe.
+my roommate will go to surat this evening.,maaro roommet aaje saanje surat jashe.
+my friend is going to the restaurant this morning.,maaro mitra aaje savaare restorantmaa jaai rahyaa chhe.
+we have to upload the file on wednesday.,amaare budhvaare faail aplod karvi chhe.
+you have to have breakfast on tuesday.,tamaare mangalvaare naasto karvo chhe.
+he is going to the airport this afternoon.,te aaje bapore erporte jaai rahyaa chhe.
+my brother is going to the gym on sunday.,maaro bhaai ravivaare jimmaa jaai rahyaa chhe.
+my sister is not going to the airport tonight.,maari bahen aaje raate erporte nathi jaavaanaa.
+he wants to talk to you right now.,te atyaare tamaari saathe vaat karvi ichchhe chhe.
+you want to charge my phone on wednesday.,tame budhvaare maaro fon chaarj karvo ichchhe chhe.
+the student is going to the classroom on thursday.,vidyaarthi guruvaare klaasroommaa jaai rahyaa chhe.
+our team is going to the library in the evening.,amaari tim saanje laibrerimaa jaai rahyaa chhe.
+my brother will go to the hostel on sunday.,maaro bhaai ravivaare hostelmaa jashe.
+my sister will go to home on monday.,maari bahen somvaare ghare jashe.
+my brother is going to the bus stop this evening.,maaro bhaai aaje saanje bas stope jaai rahyaa chhe.
+i want to call my parents at 8 am.,hun aath vaagye maaraa mummy pappane fon karvo ichchhe chhe.
+i am going to pune in the evening.,hun saanje pune jaaun chhu.
+she is not going to vadodara before dinner.,te raatnaa jamvaa pahelaa vadodara nathi jaavaanaa.
+i am not going to the library tonight.,hun aaje raate laibrerimaa nathi jaavaano.
+he has to practice coding at 8 am.,tene aath vaagye koding ni prektis karvi chhe.
+our team is going to the hostel on sunday.,amaari tim ravivaare hostelmaa jaai rahyaa chhe.
+my friend will go to the market today.,maaro mitra aaje bajaare jashe.
+you are not going to college this weekend.,tame aa vikend par koleje nathi jaavaanaa.
+our teacher is not going to the lab in the evening.,amaaraa shikshak saanje lebmaa nathi jaavaanaa.
+i have to clean the room soon.,maare jaldij room saaf karvo chhe.
+you need to cook dinner tonight.,tamaare aaje raate raatnu jamvaanu banaavvu jaroori chhe.
+he has to write the notes right now.,tene atyaare nots lakhvi chhe.
+she is going to the bus stop soon.,te jaldij bas stope jaai rahyaa chhe.
+i am going to the canteen this evening.,hun aaje saanje kentinmaa jaaun chhu.
+my friend will go to the restaurant this weekend.,maaro mitra aa vikend par restorantmaa jashe.
+i am going to the hostel tomorrow.,hun kaale hostelmaa jaaun chhu.
+we want to play cricket this afternoon.,ame aaje bapore kriket ramvu ichchhe chhe.
+she is going to vadodara right now.,te atyaare vadodara jaai rahyaa chhe.
+they need to check my email this afternoon.,temne aaje bapore maaro imel chek karvo jaroori chhe.
+my mother is going to the hospital tonight.,maari mummy aaje raate hospitale jaai rahyaa chhe.
+he is not going to rajkot every day.,te darroj rajkot nathi jaavaanaa.
+please fix this bug,maherbaani karine aa bag fiks karo
+we are going to the restaurant in the morning.,ame savaare restorantmaa jaai rahyaa chhiye.
+they have to complete the work on sunday.,temne ravivaare kaam pooru karvu chhe.
+the student is going to bangalore at 5 pm.,vidyaarthi paanch vaagye bengaluru jaai rahyaa chhe.
+the student is not going to pune on friday.,vidyaarthi shukravaare pune nathi jaavaanaa.
+what is the accuracy?,ekyuresi ketli aavi?
+my brother will go to the lab in the morning.,maaro bhaai savaare lebmaa jashe.
+my father will go to the hostel on saturday.,maaraa pappa shanivaare hostelmaa jashe.
+i have to call my parents at 8 am.,maare aath vaagye maaraa mummy pappane fon karvo chhe.
+she has to finish this project on wednesday.,tene budhvaare aa projekt pooro karvo chhe.
+my father is not going to the canteen on thursday.,maaraa pappa guruvaare kentinmaa nathi jaavaanaa.
+he is going to college tomorrow.,te kaale koleje jaai rahyaa chhe.
+my mother is not going to the park at 5 pm.,maari mummy paanch vaagye baagmaa nathi jaavaanaa.
+they have to practice coding on friday.,temne shukravaare koding ni prektis karvi chhe.
+good afternoon,shubh bapor
+they need to have breakfast on wednesday.,temne budhvaare naasto karvo jaroori chhe.
+the student will go to the cafe today.,vidyaarthi aaje kefemaa jashe.
+she is not going to the railway station on monday.,te somvaare relve steshane nathi jaavaanaa.
+she needs to go for a walk next week.,tene aavtaa athaavaadiye chaalvaa javu jaroori chhe.
+we are going to vadodara right now.,ame atyaare vadodara jaai rahyaa chhiye.
+they will go to the restaurant at night.,te o raate restorantmaa jashe.
+he is going to the gym at 5 pm.,te paanch vaagye jimmaa jaai rahyaa chhe.
+he has to learn python this evening.,tene aaje saanje paythan shikhvu chhe.
+she will go to the gym in the evening.,te saanje jimmaa jashe.
+my friend is not going to the hospital on tuesday.,maaro mitra mangalvaare hospitale nathi jaavaanaa.
+we have to have breakfast soon.,amaare jaldij naasto karvo chhe.
+our teacher will go to the classroom on wednesday.,amaaraa shikshak budhvaare klaasroommaa jashe.
+you will go to the railway station on tuesday.,tame mangalvaare relve steshane jashe.
+you have to practice coding at 5 pm.,tamaare paanch vaagye koding ni prektis karvi chhe.
+they will go to the temple at 5 pm.,te o paanch vaagye mandire jashe.
+we will go to the canteen after lunch.,ame jamiyaa pachhi kentinmaa jashe.
+our teacher is going to the museum next week.,amaaraa shikshak aavtaa athaavaadiye sangraahaalayamaan jaai rahyaa chhe.
+we will go to mumbai in the morning.,ame savaare mumbai jashe.
+my brother is not going to mumbai this weekend.,maaro bhaai aa vikend par mumbai nathi jaavaanaa.
+the student is not going to home at 8 am.,vidyaarthi aath vaagye ghare nathi jaavaanaa.
+i have to check my email at night.,maare raate maaro imel chek karvo chhe.
+my brother is not going to pune on friday.,maaro bhaai shukravaare pune nathi jaavaanaa.
+we are going to surat before dinner.,ame raatnaa jamvaa pahelaa surat jaai rahyaa chhiye.
+you want to practice coding on thursday.,tame guruvaare koding ni prektis karvi ichchhe chhe.
+you want to upload the file this evening.,tame aaje saanje faail aplod karvi ichchhe chhe.
+our team will go to delhi this evening.,amaari tim aaje saanje delhi jashe.
+she will go to bangalore right now.,te atyaare bengaluru jashe.
+he is not going to rajkot on thursday.,te guruvaare rajkot nathi jaavaanaa.
+she wants to drink some water today.,te aaje thodu paani pivu ichchhe chhe.
+we are going to home in the evening.,ame saanje ghare jaai rahyaa chhiye.
+he is not going to the lab on tuesday.,te mangalvaare lebmaa nathi jaavaanaa.
+our teacher is going to surat next week.,amaaraa shikshak aavtaa athaavaadiye surat jaai rahyaa chhe.
+you are going to the mall on monday.,tame somvaare molmaa jaai rahyaa chho.
+you are not going to university tomorrow.,tame kaale yunivarsitimaa nathi jaavaanaa.
+he is going to mumbai in the evening.,te saanje mumbai jaai rahyaa chhe.
+my friend wants to drink some water tomorrow.,maaro mitra kaale thodu paani pivu ichchhe chhe.
+the student is not going to college tonight.,vidyaarthi aaje raate koleje nathi jaavaanaa.
+we want to learn python soon.,ame jaldij paythan shikhvu ichchhe chhe.
+my sister is not going to the bank on tuesday.,maari bahen mangalvaare benke nathi jaavaanaa.
+our teacher will go to vadodara this evening.,amaaraa shikshak aaje saanje vadodara jashe.
+my brother wants to finish this project this afternoon.,maaro bhaai aaje bapore aa projekt pooro karvo ichchhe chhe.
+my father is going to bangalore in the evening.,maaraa pappa saanje bengaluru jaai rahyaa chhe.
+my friend has to buy groceries on thursday.,maaraa mitrane guruvaare kariyaanu kharidvu chhe.
+we need to drink some water this evening.,amaare aaje saanje thodu paani pivu jaroori chhe.
+our teacher is going to the hospital next week.,amaaraa shikshak aavtaa athaavaadiye hospitale jaai rahyaa chhe.
+my father will go to the hostel every day.,maaraa pappa darroj hostelmaa jashe.
+your voice is breaking,tamaaro avaaj kapaai rahyo chhe
+my friend will go to home this afternoon.,maaro mitra aaje bapore ghare jashe.
+my roommate is going to the classroom this weekend.,maaro roommet aa vikend par klaasroommaa jaai rahyaa chhe.
+they need to meet my friends in the evening.,temne saanje maaraa mitrone malvu jaroori chhe.
+i have to charge my phone on sunday.,maare ravivaare maaro fon chaarj karvo chhe.
+he needs to take some rest in the morning.,tene savaare thodo aaraam karvo jaroori chhe.
+i am not going to surat in the evening.,hun saanje surat nathi jaavaano.
+my friend will go to home this morning.,maaro mitra aaje savaare ghare jashe.
+she wants to submit the assignment this afternoon.,te aaje bapore asaaiment sabmit karvu ichchhe chhe.
+our team is going to office on friday.,amaari tim shukravaare ofise jaai rahyaa chhe.
+he has to book the ticket soon.,tene jaldij tikit buk karvi chhe.
+my friend is not going to the lab this evening.,maaro mitra aaje saanje lebmaa nathi jaavaanaa.
+the student will go to bangalore at 5 pm.,vidyaarthi paanch vaagye bengaluru jashe.
+i want to check my email this morning.,hun aaje savaare maaro imel chek karvo ichchhe chhe.
+he wants to meet my friends in the evening.,te saanje maaraa mitrone malvu ichchhe chhe.
+you are not going to the railway station at night.,tame raate relve steshane nathi jaavaanaa.
+my sister will go to the hostel at night.,maari bahen raate hostelmaa jashe.
+the student is going to vadodara on sunday.,vidyaarthi ravivaare vadodara jaai rahyaa chhe.
+you will go to the bank on saturday.,tame shanivaare benke jashe.
+he needs to listen to music tomorrow.,tene kaale sangeet saambhalvu jaroori chhe.
+i will go to the market in the evening.,hun saanje bajaare jaish.
+our team will go to the market this afternoon.,amaari tim aaje bapore bajaare jashe.
+they are not going to the hospital today.,te o aaje hospitale nathi jaavaanaa.
+nice to meet you,tamne maline aanand thayo
+my friend will go to mumbai this weekend.,maaro mitra aa vikend par mumbai jashe.
+the student is not going to the hostel today.,vidyaarthi aaje hostelmaa nathi jaavaanaa.
+we are going to the library on friday.,ame shukravaare laibrerimaa jaai rahyaa chhiye.
+she has to meet my friends this weekend.,tene aa vikend par maaraa mitrone malvu chhe.
+my brother is not going to the classroom at 5 pm.,maaro bhaai paanch vaagye klaasroommaa nathi jaavaanaa.
+they will go to the temple in the evening.,te o saanje mandire jashe.
+we need to wash the clothes in the morning.,amaare savaare kapdaa dhovaa jaroori chhe.
+they need to buy groceries in the evening.,temne saanje kariyaanu kharidvu jaroori chhe.
+you want to learn python tomorrow.,tame kaale paythan shikhvu ichchhe chhe.
+my sister is not going to bangalore after lunch.,maari bahen jamiyaa pachhi bengaluru nathi jaavaanaa.
+my friend is going to the temple on thursday.,maaro mitra guruvaare mandire jaai rahyaa chhe.
+he is going to office on sunday.,te ravivaare ofise jaai rahyaa chhe.
+my friend is not going to the market this morning.,maaro mitra aaje savaare bajaare nathi jaavaanaa.
+my friend is going to surat on monday.,maaro mitra somvaare surat jaai rahyaa chhe.
+you want to drink some water at 8 am.,tame aath vaagye thodu paani pivu ichchhe chhe.
+our team is not going to the library on friday.,amaari tim shukravaare laibrerimaa nathi jaavaanaa.
+my father will go to home on saturday.,maaraa pappa shanivaare ghare jashe.
+she will go to the restaurant every day.,te darroj restorantmaa jashe.
+i will go to the canteen on thursday.,hun guruvaare kentinmaa jaish.
+she will go to vadodara every day.,te darroj vadodara jashe.
+we are going to college on thursday.,ame guruvaare koleje jaai rahyaa chhiye.
+we need to check my email before dinner.,amaare raatnaa jamvaa pahelaa maaro imel chek karvo jaroori chhe.
+she is not going to delhi tonight.,te aaje raate delhi nathi jaavaanaa.
+she will go to mumbai this afternoon.,te aaje bapore mumbai jashe.
+she wants to meet my friends today.,te aaje maaraa mitrone malvu ichchhe chhe.
+my sister is going to home after lunch.,maari bahen jamiyaa pachhi ghare jaai rahyaa chhe.
+my friend needs to read a book on tuesday.,maaraa mitrane mangalvaare ek pustak vaanchvu jaroori chhe.
+our teacher will go to the hostel in the morning.,amaaraa shikshak savaare hostelmaa jashe.
+he will go to the bank in the morning.,te savaare benke jashe.
+they are not going to the museum on tuesday.,te o mangalvaare sangraahaalayamaan nathi jaavaanaa.
+our team is going to the museum this weekend.,amaari tim aa vikend par sangraahaalayamaan jaai rahyaa chhe.
+she needs to study for the exam on wednesday.,tene budhvaare pariksha maate bhanvu jaroori chhe.
+you have to charge my phone soon.,tamaare jaldij maaro fon chaarj karvo chhe.
+we have to cook dinner soon.,amaare jaldij raatnu jamvaanu banaavvu chhe.
+they have to submit the assignment tonight.,temne aaje raate asaaiment sabmit karvu chhe.
+i will go to home every day.,hun darroj ghare jaish.
+happy to see you,tamne joine khushi thai
+i will go to the restaurant in the morning.,hun savaare restorantmaa jaish.
+they are not going to the market at 8 am.,te o aath vaagye bajaare nathi jaavaanaa.
+my friend needs to read a book this weekend.,maaraa mitrane aa vikend par ek pustak vaanchvu jaroori chhe.
+my friend will go to university on thursday.,maaro mitra guruvaare yunivarsitimaa jashe.
+the student is going to ahmedabad on monday.,vidyaarthi somvaare ahmedabad jaai rahyaa chhe.
+my father is not going to the airport this morning.,maaraa pappa aaje savaare erporte nathi jaavaanaa.
+i am not going to bangalore this afternoon.,hun aaje bapore bengaluru nathi jaavaano.
+my mother is not going to the airport in the morning.,maari mummy savaare erporte nathi jaavaanaa.
+i have to upload the file tonight.,maare aaje raate faail aplod karvi chhe.
+we want to upload the file on thursday.,ame guruvaare faail aplod karvi ichchhe chhe.
+my roommate is going to the temple tonight.,maaro roommet aaje raate mandire jaai rahyaa chhe.
+the student is going to the railway station next week.,vidyaarthi aavtaa athaavaadiye relve steshane jaai rahyaa chhe.
+you are not going to ahmedabad this afternoon.,tame aaje bapore ahmedabad nathi jaavaanaa.
+she has to take some rest at 8 am.,tene aath vaagye thodo aaraam karvo chhe.
+my sister is going to the railway station at 8 am.,maari bahen aath vaagye relve steshane jaai rahyaa chhe.
+my mother is not going to the canteen on saturday.,maari mummy shanivaare kentinmaa nathi jaavaanaa.
+we need to buy groceries this afternoon.,amaare aaje bapore kariyaanu kharidvu jaroori chhe.
+my mother is not going to mumbai this weekend.,maari mummy aa vikend par mumbai nathi jaavaanaa.
+i want to talk to you on friday.,hun shukravaare tamaari saathe vaat karvi ichchhe chhe.
+you need to book the ticket right now.,tamaare atyaare tikit buk karvi jaroori chhe.
+i want to take some rest on sunday.,hun ravivaare thodo aaraam karvo ichchhe chhe.
+they need to watch a movie on sunday.,temne ravivaare ek filam jovi jaroori chhe.
+we are going to university this weekend.,ame aa vikend par yunivarsitimaa jaai rahyaa chhiye.
+i need to watch a movie on monday.,maare somvaare ek filam jovi jaroori chhe.
+we need to listen to music in the morning.,amaare savaare sangeet saambhalvu jaroori chhe.
+we will go to the gym this evening.,ame aaje saanje jimmaa jashe.
+my mother is not going to surat today.,maari mummy aaje surat nathi jaavaanaa.
+they will go to the canteen at 8 am.,te o aath vaagye kentinmaa jashe.
+my mother is going to the park today.,maari mummy aaje baagmaa jaai rahyaa chhe.
+he is not going to the library on saturday.,te shanivaare laibrerimaa nathi jaavaanaa.
+my friend has to buy groceries at 5 pm.,maaraa mitrane paanch vaagye kariyaanu kharidvu chhe.
+i am going to home on thursday.,hun guruvaare ghare jaaun chhu.
+she has to cook dinner on thursday.,tene guruvaare raatnu jamvaanu banaavvu chhe.
+my roommate is going to the canteen this morning.,maaro roommet aaje savaare kentinmaa jaai rahyaa chhe.
+my roommate is going to ahmedabad today.,maaro roommet aaje ahmedabad jaai rahyaa chhe.
+we are going to the temple this weekend.,ame aa vikend par mandire jaai rahyaa chhiye.
+you are not going to home at 5 pm.,tame paanch vaagye ghare nathi jaavaanaa.
+you need to listen to music on tuesday.,tamaare mangalvaare sangeet saambhalvu jaroori chhe.
+my father is not going to the museum right now.,maaraa pappa atyaare sangraahaalayamaan nathi jaavaanaa.
+he wants to practice coding today.,te aaje koding ni prektis karvi ichchhe chhe.
+my roommate will go to pune soon.,maaro roommet jaldij pune jashe.
+we have to talk to you next week.,amaare aavtaa athaavaadiye tamaari saathe vaat karvi chhe.
+they are going to the park tomorrow.,te o kaale baagmaa jaai rahyaa chhe.
+my friend wants to read a book this afternoon.,maaro mitra aaje bapore ek pustak vaanchvu ichchhe chhe.
+he has to cook dinner on sunday.,tene ravivaare raatnu jamvaanu banaavvu chhe.
+you will go to office in the evening.,tame saanje ofise jashe.
+my brother is going to the cafe at 5 pm.,maaro bhaai paanch vaagye kefemaa jaai rahyaa chhe.
+my sister will go to office this morning.,maari bahen aaje savaare ofise jashe.
+we will go to pune this afternoon.,ame aaje bapore pune jashe.
+my friend has to play cricket on saturday.,maaraa mitrane shanivaare kriket ramvu chhe.
+she wants to have breakfast next week.,te aavtaa athaavaadiye naasto karvo ichchhe chhe.
+my mother is not going to the cafe in the morning.,maari mummy savaare kefemaa nathi jaavaanaa.
+we are going to the bus stop this morning.,ame aaje savaare bas stope jaai rahyaa chhiye.
+he has to charge my phone next week.,tene aavtaa athaavaadiye maaro fon chaarj karvo chhe.
+our teacher will go to university in the evening.,amaaraa shikshak saanje yunivarsitimaa jashe.
+my friend will go to the bus stop on friday.,maaro mitra shukravaare bas stope jashe.
+we need to book the ticket this evening.,amaare aaje saanje tikit buk karvi jaroori chhe.
+i am going to the airport tomorrow.,hun kaale erporte jaaun chhu.
+the student will go to the market on saturday.,vidyaarthi shanivaare bajaare jashe.
+my roommate will go to the bus stop this afternoon.,maaro roommet aaje bapore bas stope jashe.
+we are going to the park at 5 pm.,ame paanch vaagye baagmaa jaai rahyaa chhiye.
+our teacher is going to rajkot in the evening.,amaaraa shikshak saanje rajkot jaai rahyaa chhe.
+he wants to read a book on thursday.,te guruvaare ek pustak vaanchvu ichchhe chhe.
+you have to charge my phone every day.,tamaare darroj maaro fon chaarj karvo chhe.
+i am not going to the lab tomorrow.,hun kaale lebmaa nathi jaavaano.
+we are going to the canteen on wednesday.,ame budhvaare kentinmaa jaai rahyaa chhiye.
+i am not going to the museum tonight.,hun aaje raate sangraahaalayamaan nathi jaavaano.
+our team is not going to the bus stop soon.,amaari tim jaldij bas stope nathi jaavaanaa.
+my friend is not going to the restaurant in the evening.,maaro mitra saanje restorantmaa nathi jaavaanaa.
+he wants to submit the assignment on saturday.,te shanivaare asaaiment sabmit karvu ichchhe chhe.
+you have to take some rest after lunch.,tamaare jamiyaa pachhi thodo aaraam karvo chhe.
+my friend is not going to the market today.,maaro mitra aaje bajaare nathi jaavaanaa.
+they have to complete the work on thursday.,temne guruvaare kaam pooru karvu chhe.
+they want to go for a walk tomorrow.,te o kaale chaalvaa javu ichchhe chhe.
+my father will go to home soon.,maaraa pappa jaldij ghare jashe.
+my mother is going to the market today.,maari mummy aaje bajaare jaai rahyaa chhe.
+the student is not going to bangalore after lunch.,vidyaarthi jamiyaa pachhi bengaluru nathi jaavaanaa.
+my sister is not going to delhi right now.,maari bahen atyaare delhi nathi jaavaanaa.
+my friend is not going to the bank on monday.,maaro mitra somvaare benke nathi jaavaanaa.
+i need to pay the bill right now.,maare atyaare bil bharvu jaroori chhe.
+he is going to the cafe before dinner.,te raatnaa jamvaa pahelaa kefemaa jaai rahyaa chhe.
+the student is not going to the hostel this morning.,vidyaarthi aaje savaare hostelmaa nathi jaavaanaa.
+i have to practice coding tonight.,maare aaje raate koding ni prektis karvi chhe.
+my brother is going to the museum soon.,maaro bhaai jaldij sangraahaalayamaan jaai rahyaa chhe.
+we need to write the notes this weekend.,amaare aa vikend par nots lakhvi jaroori chhe.
+she wants to complete the work on monday.,te somvaare kaam pooru karvu ichchhe chhe.
+he has to have breakfast this weekend.,tene aa vikend par naasto karvo chhe.
+she needs to study for the exam tomorrow.,tene kaale pariksha maate bhanvu jaroori chhe.
+they want to learn python this weekend.,te o aa vikend par paythan shikhvu ichchhe chhe.
+i will go to the cafe on wednesday.,hun budhvaare kefemaa jaish.
+my roommate is not going to the park at 5 pm.,maaro roommet paanch vaagye baagmaa nathi jaavaanaa.
+they want to write the notes on saturday.,te o shanivaare nots lakhvi ichchhe chhe.
+my friend wants to write the notes this afternoon.,maaro mitra aaje bapore nots lakhvi ichchhe chhe.
+our team will go to the market soon.,amaari tim jaldij bajaare jashe.
+i want to write the notes every day.,hun darroj nots lakhvi ichchhe chhe.
+i want to upload the file this weekend.,hun aa vikend par faail aplod karvi ichchhe chhe.
+our teacher will go to the restaurant on sunday.,amaaraa shikshak ravivaare restorantmaa jashe.
+i want to watch a movie tomorrow.,hun kaale ek filam jovi ichchhe chhe.
+they are not going to vadodara this evening.,te o aaje saanje vadodara nathi jaavaanaa.
+i am not going to the mall on sunday.,hun ravivaare molmaa nathi jaavaano.
+my friend is not going to the market on monday.,maaro mitra somvaare bajaare nathi jaavaanaa.
+they need to listen to music soon.,temne jaldij sangeet saambhalvu jaroori chhe.
+my roommate will go to rajkot at 5 pm.,maaro roommet paanch vaagye rajkot jashe.
+i am not going to the bus stop on tuesday.,hun mangalvaare bas stope nathi jaavaano.
+we have to finish this project before dinner.,amaare raatnaa jamvaa pahelaa aa projekt pooro karvo chhe.
+he is going to office this weekend.,te aa vikend par ofise jaai rahyaa chhe.
+our team is not going to office on sunday.,amaari tim ravivaare ofise nathi jaavaanaa.
+my friend will go to the mall this morning.,maaro mitra aaje savaare molmaa jashe.
+my brother is going to surat tomorrow.,maaro bhaai kaale surat jaai rahyaa chhe.
+our team is not going to the canteen on saturday.,amaari tim shanivaare kentinmaa nathi jaavaanaa.
+i am not going to pune before dinner.,hun raatnaa jamvaa pahelaa pune nathi jaavaano.
+the student is not going to the classroom this weekend.,vidyaarthi aa vikend par klaasroommaa nathi jaavaanaa.
+you are going to the hostel right now.,tame atyaare hostelmaa jaai rahyaa chho.
+they want to call my parents tomorrow.,te o kaale maaraa mummy pappane fon karvo ichchhe chhe.
+my roommate will go to vadodara next week.,maaro roommet aavtaa athaavaadiye vadodara jashe.
+he wants to study for the exam on saturday.,te shanivaare pariksha maate bhanvu ichchhe chhe.
+my friend has to talk to you right now.,maaraa mitrane atyaare tamaari saathe vaat karvi chhe.
+our teacher is not going to the railway station on thursday.,amaaraa shikshak guruvaare relve steshane nathi jaavaanaa.
+my roommate is going to the temple on sunday.,maaro roommet ravivaare mandire jaai rahyaa chhe.
+our team is going to the library on sunday.,amaari tim ravivaare laibrerimaa jaai rahyaa chhe.
+she wants to write the notes this weekend.,te aa vikend par nots lakhvi ichchhe chhe.
+i need to drink tea on thursday.,maare guruvaare chaa pivi jaroori chhe.
+they are going to the market every day.,te o darroj bajaare jaai rahyaa chhe.
+we are not going to rajkot tomorrow.,ame kaale rajkot nathi jaavaanaa.
+she is going to the bank before dinner.,te raatnaa jamvaa pahelaa benke jaai rahyaa chhe.
+they will go to the mall soon.,te o jaldij molmaa jashe.
+my friend wants to take some rest on friday.,maaro mitra shukravaare thodo aaraam karvo ichchhe chhe.
+my roommate will go to the museum in the evening.,maaro roommet saanje sangraahaalayamaan jashe.
+my father is not going to vadodara soon.,maaraa pappa jaldij vadodara nathi jaavaanaa.
+my brother is not going to office after lunch.,maaro bhaai jamiyaa pachhi ofise nathi jaavaanaa.
+my friend needs to read a book after lunch.,maaraa mitrane jamiyaa pachhi ek pustak vaanchvu jaroori chhe.
+my friend has to cook dinner on sunday.,maaraa mitrane ravivaare raatnu jamvaanu banaavvu chhe.
+i am not going to home at 8 am.,hun aath vaagye ghare nathi jaavaano.
+we will go to the library this afternoon.,ame aaje bapore laibrerimaa jashe.
+the student is not going to the library this weekend.,vidyaarthi aa vikend par laibrerimaa nathi jaavaanaa.
+we want to practice coding on friday.,ame shukravaare koding ni prektis karvi ichchhe chhe.
+we have to wash the clothes at night.,amaare raate kapdaa dhovaa chhe.
+we need to have breakfast on monday.,amaare somvaare naasto karvo jaroori chhe.
+she will go to vadodara after lunch.,te jamiyaa pachhi vadodara jashe.
+you want to call my parents soon.,tame jaldij maaraa mummy pappane fon karvo ichchhe chhe.
+they are not going to mumbai soon.,te o jaldij mumbai nathi jaavaanaa.
+you want to clean the room every day.,tame darroj room saaf karvo ichchhe chhe.
+my sister will go to university in the morning.,maari bahen savaare yunivarsitimaa jashe.
+i am not going to the classroom soon.,hun jaldij klaasroommaa nathi jaavaano.
+my brother will go to the gym this morning.,maaro bhaai aaje savaare jimmaa jashe.
+he has to cook dinner before dinner.,tene raatnaa jamvaa pahelaa raatnu jamvaanu banaavvu chhe.
+i want to complete the work this evening.,hun aaje saanje kaam pooru karvu ichchhe chhe.
+our team will go to the canteen on sunday.,amaari tim ravivaare kentinmaa jashe.
+they want to wash the clothes this evening.,te o aaje saanje kapdaa dhovaa ichchhe chhe.
+he will go to office on wednesday.,te budhvaare ofise jashe.
+my mother is going to the canteen this morning.,maari mummy aaje savaare kentinmaa jaai rahyaa chhe.
+my friend will go to the hostel tomorrow.,maaro mitra kaale hostelmaa jashe.
+come here,ahiyaa aavo
+she has to cook dinner on tuesday.,tene mangalvaare raatnu jamvaanu banaavvu chhe.
+they are going to the restaurant at night.,te o raate restorantmaa jaai rahyaa chhe.
+my sister will go to university this weekend.,maari bahen aa vikend par yunivarsitimaa jashe.
+he wants to pay the bill tonight.,te aaje raate bil bharvu ichchhe chhe.
+i am not going to the temple before dinner.,hun raatnaa jamvaa pahelaa mandire nathi jaavaano.
+our team is going to the lab every day.,amaari tim darroj lebmaa jaai rahyaa chhe.
+we want to upload the file before dinner.,ame raatnaa jamvaa pahelaa faail aplod karvi ichchhe chhe.
+my father is not going to rajkot this afternoon.,maaraa pappa aaje bapore rajkot nathi jaavaanaa.
+my mother is not going to the mall at 5 pm.,maari mummy paanch vaagye molmaa nathi jaavaanaa.
+they want to buy groceries in the evening.,te o saanje kariyaanu kharidvu ichchhe chhe.
+she wants to buy groceries right now.,te atyaare kariyaanu kharidvu ichchhe chhe.
+we will go to the hostel tonight.,ame aaje raate hostelmaa jashe.
+i am going to rajkot on friday.,hun shukravaare rajkot jaaun chhu.
+my father is not going to university in the morning.,maaraa pappa savaare yunivarsitimaa nathi jaavaanaa.
+i need to read a book this afternoon.,maare aaje bapore ek pustak vaanchvu jaroori chhe.
+my father is not going to university at 5 pm.,maaraa pappa paanch vaagye yunivarsitimaa nathi jaavaanaa.
+my friend is going to office at night.,maaro mitra raate ofise jaai rahyaa chhe.
+my friend is going to the temple in the evening.,maaro mitra saanje mandire jaai rahyaa chhe.
+they want to upload the file this evening.,te o aaje saanje faail aplod karvi ichchhe chhe.
+you want to go for a walk on saturday.,tame shanivaare chaalvaa javu ichchhe chhe.
+my sister is going to the canteen this evening.,maari bahen aaje saanje kentinmaa jaai rahyaa chhe.
+he will go to the airport tomorrow.,te kaale erporte jashe.
+we are not going to the railway station on tuesday.,ame mangalvaare relve steshane nathi jaavaanaa.
+the student will go to ahmedabad right now.,vidyaarthi atyaare ahmedabad jashe.
+i need to call my parents in the morning.,maare savaare maaraa mummy pappane fon karvo jaroori chhe.
+my roommate is going to the hospital this morning.,maaro roommet aaje savaare hospitale jaai rahyaa chhe.
+she is not going to ahmedabad at night.,te raate ahmedabad nathi jaavaanaa.
+my friend needs to charge my phone on wednesday.,maaraa mitrane budhvaare maaro fon chaarj karvo jaroori chhe.
+my brother has to learn python this morning.,maaraa bhaaine aaje savaare paythan shikhvu chhe.
+she wants to complete the work right now.,te atyaare kaam pooru karvu ichchhe chhe.
+my brother has to learn python next week.,maaraa bhaaine aavtaa athaavaadiye paythan shikhvu chhe.
+see you later,pachhi maliye
+he has to drink tea after lunch.,tene jamiyaa pachhi chaa pivi chhe.
+he is going to the lab this morning.,te aaje savaare lebmaa jaai rahyaa chhe.
+my brother will go to delhi next week.,maaro bhaai aavtaa athaavaadiye delhi jashe.
+the student will go to the museum on wednesday.,vidyaarthi budhvaare sangraahaalayamaan jashe.
+my father is going to pune soon.,maaraa pappa jaldij pune jaai rahyaa chhe.
+he has to attend the lecture after lunch.,tene jamiyaa pachhi lekchar atend karvo chhe.
+they are going to the hospital before dinner.,te o raatnaa jamvaa pahelaa hospitale jaai rahyaa chhe.
+the student will go to the airport in the morning.,vidyaarthi savaare erporte jashe.
+i am not going to vadodara on monday.,hun somvaare vadodara nathi jaavaano.
+the student is going to the library tomorrow.,vidyaarthi kaale laibrerimaa jaai rahyaa chhe.
+my roommate is not going to the mall on friday.,maaro roommet shukravaare molmaa nathi jaavaanaa.
+you have to meet my friends next week.,tamaare aavtaa athaavaadiye maaraa mitrone malvu chhe.
+my mother is not going to the restaurant at night.,maari mummy raate restorantmaa nathi jaavaanaa.
+my brother will go to the airport this morning.,maaro bhaai aaje savaare erporte jashe.
+the student is going to the lab at night.,vidyaarthi raate lebmaa jaai rahyaa chhe.
+you are going to the canteen right now.,tame atyaare kentinmaa jaai rahyaa chho.
+he has to study for the exam on sunday.,tene ravivaare pariksha maate bhanvu chhe.
+we are not going to college on saturday.,ame shanivaare koleje nathi jaavaanaa.
+you will go to pune on sunday.,tame ravivaare pune jashe.
+he is going to the gym every day.,te darroj jimmaa jaai rahyaa chhe.
+i need to practice coding on monday.,maare somvaare koding ni prektis karvi jaroori chhe.
+my father is not going to the museum on wednesday.,maaraa pappa budhvaare sangraahaalayamaan nathi jaavaanaa.
+my roommate is going to the cafe at 8 am.,maaro roommet aath vaagye kefemaa jaai rahyaa chhe.
+my sister will go to surat at 5 pm.,maari bahen paanch vaagye surat jashe.
+i need to finish this project on tuesday.,maare mangalvaare aa projekt pooro karvo jaroori chhe.
+he is going to the classroom this evening.,te aaje saanje klaasroommaa jaai rahyaa chhe.
+he will go to the canteen this afternoon.,te aaje bapore kentinmaa jashe.
+we will go to vadodara at 5 pm.,ame paanch vaagye vadodara jashe.
+we are going to the restaurant this afternoon.,ame aaje bapore restorantmaa jaai rahyaa chhiye.
+i want to practice coding every day.,hun darroj koding ni prektis karvi ichchhe chhe.
+we want to talk to you on saturday.,ame shanivaare tamaari saathe vaat karvi ichchhe chhe.
+she is going to vadodara today.,te aaje vadodara jaai rahyaa chhe.
+she will go to the bus stop in the evening.,te saanje bas stope jashe.
+our team is not going to the market today.,amaari tim aaje bajaare nathi jaavaanaa.
+my brother will go to college this evening.,maaro bhaai aaje saanje koleje jashe.
+we have to practice coding every day.,amaare darroj koding ni prektis karvi chhe.
+our teacher is not going to delhi on thursday.,amaaraa shikshak guruvaare delhi nathi jaavaanaa.
+my friend has to clean the room right now.,maaraa mitrane atyaare room saaf karvo chhe.
+you are not going to surat next week.,tame aavtaa athaavaadiye surat nathi jaavaanaa.
+you are going to college today.,tame aaje koleje jaai rahyaa chho.
+they are not going to the cafe on wednesday.,te o budhvaare kefemaa nathi jaavaanaa.
+my father will go to the temple on sunday.,maaraa pappa ravivaare mandire jashe.
+do you accept upi?,shu tame upi lo chho?
+he is going to office on tuesday.,te mangalvaare ofise jaai rahyaa chhe.
+you want to have breakfast in the evening.,tame saanje naasto karvo ichchhe chhe.
+you need to wash the clothes on thursday.,tamaare guruvaare kapdaa dhovaa jaroori chhe.
+my sister is going to vadodara after lunch.,maari bahen jamiyaa pachhi vadodara jaai rahyaa chhe.
+our teacher is not going to the park this morning.,amaaraa shikshak aaje savaare baagmaa nathi jaavaanaa.
+my roommate will go to the classroom on sunday.,maaro roommet ravivaare klaasroommaa jashe.
+my father is going to mumbai at night.,maaraa pappa raate mumbai jaai rahyaa chhe.
+we are going to the lab tonight.,ame aaje raate lebmaa jaai rahyaa chhiye.

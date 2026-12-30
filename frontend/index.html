@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CustomTranslatorAI — Zero-API Local Studio</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- GSAP Animation Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+</head>
+
+<body>
+    <!-- Ambient Background Glows -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+
+    <!-- Toast Notification Container -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <div class="app-shell">
+        <!-- Top Header -->
+        <header class="topbar gsap-reveal">
+            <div class="brand">
+                <div class="logo-badge">CT</div>
+                <div>
+                    <h1>CustomTranslatorAI</h1>
+                    <p class="subtitle">Zero-API • Offline • User-Driven Translation Studio</p>
+                </div>
+            </div>
+            <div class="active-badge">
+                <span class="dot"></span>
+                Active Pack: <strong id="packStatus">english_to_hindi</strong>
+            </div>
+        </header>
+
+        <!-- Main Dashboard Grid -->
+        <main class="grid">
+            <!-- Left Column: Setup, Data Upload & Training -->
+            <div class="col-left">
+                <!-- 1. Language Pack Card -->
+                <section class="card gsap-reveal">
+                    <div class="card-header">
+                        <span class="step-pill">01</span>
+                        <h2>Language Pack</h2>
+                    </div>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label>Source Language</label>
+                            <input id="srcLang" type="text" placeholder="e.g. English" value="English" />
+                        </div>
+                        <div class="input-group">
+                            <label>Target Language</label>
+                            <input id="tgtLang" type="text" placeholder="e.g. Hindi" value="Hindi" />
+                        </div>
+                    </div>
+                    <button class="btn btn-primary w-full" onclick="createPack()">Create / Load Pack</button>
+                </section>
+
+                <!-- 2. Upload Data & EDA Card (Single CSV) -->
+                <section class="card gsap-reveal">
+                    <div class="card-header">
+                        <span class="step-pill">02</span>
+                        <h2>Upload Dataset & EDA</h2>
+                    </div>
+
+                    <div class="upload-box" style="margin-bottom: 12px;">
+                        <div class="upload-title">Single Translation CSV</div>
+                        <div class="upload-hint">
+                            Any 2-column CSV: <code>source,target</code> or <code>English,Hindi</code>
+                        </div>
+                        <input type="file" id="datasetFile" accept=".csv" class="file-input"
+                            onchange="showFileName('datasetFile', 'datasetName')" />
+                        <label for="datasetFile" class="file-label" id="datasetName">Choose CSV file...</label>
+                        <button class="btn btn-secondary w-full"
+                            onclick="uploadFile('dataset', 'datasetFile', 'datasetStatus')">
+                            Upload Dataset
+                        </button>
+                        <span class="status-text" id="datasetStatus"></span>
+                    </div>
+
+                    <button class="btn btn-accent w-full" onclick="runEDA()">Clean Data & Run EDA</button>
+
+                    <div id="edaStats" class="eda-grid hidden"></div>
+                    <pre id="edaError" class="error-box hidden"></pre>
+                </section>
+
+                <!-- 3. Training Progress Card -->
+                <section class="card gsap-reveal">
+                    <div class="card-header">
+                        <span class="step-pill">03</span>
+                        <h2>Model Training</h2>
+                    </div>
+
+                    <div class="input-group" style="margin-bottom: 12px;">
+                        <label for="presetSelect">Training Preset</label>
+                        <select id="presetSelect" class="preset-select">
+                            <option value="ultra_fast">Ultra Fast (CPU • d_model=128 • 10 epochs)</option>
+                            <option value="balanced" selected>Balanced (Default • d_model=256 • 20 epochs)</option>
+                            <option value="high_accuracy">High Accuracy (GPU/Best • d_model=256 • 30 epochs)</option>
+                        </select>
+                    </div>
+
+                    <button class="btn btn-success w-full" id="trainBtn" onclick="startTraining()">
+                        Start Training (Live Progress)
+                    </button>
+
+                    <div class="progress-wrapper">
+                        <div class="progress-bar">
+                            <div id="progressFill"></div>
+                        </div>
+                        <div class="progress-meta">
+                            <span id="progressText">Idle — ready to train</span>
+                            <span id="progressPct">0%</span>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column: Offline Translation Chat -->
+            <div class="col-right">
+                <section class="card chat-card gsap-reveal">
+                    <div class="card-header">
+                        <span class="step-pill">04</span>
+                        <h2>Offline Translation Chat</h2>
+                    </div>
+                    <div id="chatBox" class="chat-box">
+                        <div class="chat-empty" id="chatEmpty">
+                            Upload your <code>dataset.csv</code> and run EDA, then type a word or sentence below to
+                            translate offline.
+                        </div>
+                    </div>
+                    <div class="chat-input-bar">
+                        <input id="chatInput" type="text" placeholder="Type text to translate (Press Enter)..."
+                            onkeydown="if(event.key==='Enter') sendTranslate()" />
+                        <button class="btn btn-primary" onclick="sendTranslate()">Translate</button>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+
+</html>

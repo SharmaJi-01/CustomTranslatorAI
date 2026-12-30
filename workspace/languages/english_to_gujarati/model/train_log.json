@@ -1,0 +1,112 @@
+[
+  {
+    "epoch": 1,
+    "total_epochs": 20,
+    "progress_percent": 5,
+    "loss": 6.0786,
+    "val_loss": 3.2736,
+    "epoch_seconds": 21.2,
+    "preset": "balanced",
+    "device": "cpu",
+    "status": "training"
+  },
+  {
+    "epoch": 2,
+    "total_epochs": 20,
+    "progress_percent": 10,
+    "loss": 2.5677,
+    "val_loss": 0.2704,
+    "epoch_seconds": 16.7,
+    "preset": "balanced",
+    "device": "cpu",
+    "status": "training"
+  },
+  {
+    "epoch": 3,
+    "total_epochs": 20,
+    "progress_percent": 15,
+    "loss": 1.3502,
+    "val_loss": 0.1581,
+    "epoch_seconds": 14.2,
+    "preset": "balanced",
+    "device": "cpu",
+    "status": "training"
+  },
+  {
+    "epoch": 4,
+    "total_epochs": 20,
+    "progress_percent": 20,
+    "loss": 1.2756,
+    "val_loss": 0.175,
+    "epoch_seconds": 13.9,
+    "preset": "balanced",
+    "device": "cpu",
+    "status": "training"
+  },
+  {
+    "epoch": 5,
+    "total_epochs": 20,
+    "progress_percent": 25,
+    "loss": 1.2475,
+    "val_loss": 0.173,
+    "epoch_seconds": 20.1,
+    "preset": "balanced",
+    "device": "cpu",
+    "status": "training"
+  },
+  {
+    "epoch": 6,
+    "total_epochs": 20,
+    "progress_percent": 30,
+    "loss": 1.2345,
+    "val_loss": 0.1648,
+    "epoch_seconds": 20.6,
+    "preset": "balanced",
+    "device": "cpu",
+    "status": "training"
+  },
+  {
+    "epoch": 7,
+    "total_epochs": 20,
+    "progress_percent": 35,
+    "loss": 1.2209,
+    "val_loss": 0.1771,
+    "epoch_seconds": 25.1,
+    "preset": "balanced",
+    "device": "cpu",
+    "status": "training"
+  },
+  {
+    "epoch": 8,
+    "total_epochs": 20,
+    "progress_percent": 40,
+    "loss": 1.2245,
+    "val_loss": 0.1693,
+    "epoch_seconds": 26.3,
+    "preset": "balanced",
+    "device": "cpu",
+    "status": "training"
+  },
+  {
+    "epoch": 9,
+    "total_epochs": 20,
+    "progress_percent": 45,
+    "loss": 1.1859,
+    "val_loss": 0.1691,
+    "epoch_seconds": 24.4,
+    "preset": "balanced",
+    "device": "cpu",
+    "status": "training"
+  },
+  {
+    "epoch": 10,
+    "total_epochs": 20,
+    "progress_percent": 100,
+    "loss": 1.1761,
+    "val_loss": 0.1709,
+    "epoch_seconds": 23.3,
+    "preset": "balanced",
+    "device": "cpu",
+    "status": "training"
+  }
+]

@@ -1,0 +1,7 @@
+﻿.venv/
+__pycache__/
+*.pyc
+workspace/languages/*/model/*.pt
+workspace/languages/*/tokenizer/*.model
+workspace/languages/*/tokenizer/*.vocab
+.env

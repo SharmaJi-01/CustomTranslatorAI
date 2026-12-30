@@ -1,0 +1,10 @@
+{
+  "initial_rows": 5000,
+  "cleaned_rows": 5000,
+  "removed_duplicates_or_empty": 0,
+  "dictionary_words": 13,
+  "train_rows": 4500,
+  "val_rows": 500,
+  "avg_source_len_words": 6.13,
+  "avg_target_len_words": 5.68
+}
